@@ -28,10 +28,10 @@ jobs:
     steps:
 
       - name: checkout repo content
-        uses: actions/checkout@v5 # checkout the repository content to github runner
+        uses: actions/checkout@v7 # checkout the repository content to github runner
 
       - name: setup python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           # 3.9 is EOL and is not built for the current ubuntu-latest image (26.04).
           python-version: '3.12'
