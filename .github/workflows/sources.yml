@@ -1,0 +1,49 @@
+name: refresh sources
+
+on:
+  schedule:
+    # 03:00 UTC on the 1st of every month.
+    - cron: "0 3 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sources-updater
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+
+      - name: checkout repo content
+        uses: actions/checkout@v5
+
+      - name: setup python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: install python packages
+        run: python -m pip install -r requirements.txt
+
+      - name: expire channels with no posts in 30 days and promote active candidates
+        run: python check_sources.py --prune --add candidates.json --max-age-days 30
+
+      - name: rebuild config.txt from the refreshed source list
+        run: python config.py
+
+      - name: commit and push changes
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          if [ -z "$(git status --porcelain -- sources.json expired_sources.json config.txt)" ]; then
+            echo "sources and configs unchanged, nothing to commit"
+            exit 0
+          fi
+          git add sources.json expired_sources.json config.txt
+          git commit -m "UPDATE sources $(date -u '+%Y-%m-%d') UTC"
+          git push

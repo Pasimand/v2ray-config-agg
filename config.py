@@ -1,78 +1,13 @@
-import requests
-from bs4 import BeautifulSoup
+import json
+import sys
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 
-webpage_addresses = [
-    "https://t.me/s/filterkoshi",
-    "https://t.me/s/MsV2ray",
-    "https://t.me/s/msv2raynp",
-    "https://t.me/s/Outline_Vpn",
-    "https://t.me/s/outlineOpenKey",
-    "https://t.me/s/ARv2ray",
-    "https://t.me/s/v2rayng_org",
-    "https://t.me/s/freeownvpn",
-    "https://t.me/s/msv2raynp",
-    "https://t.me/s/v2rayngvpn",
-    "https://t.me/s/V_2rayngVpn",
-    "https://t.me/s/VpnOrgSec",
-    "https://t.me/s/v2ray_outlineir",
-    "https://t.me/s/PrivateVPNs",
-    "https://t.me/s/V2RAY_VMESS_free",
-    "https://t.me/s/ShadowsocksM",
-    "https://t.me/s/proxy_mtm",
-    "https://t.me/s/ShadowSocks_s",
-    "https://t.me/s/VmessProtocol",
-    "https://t.me/s/FOX_VPN66",
-    "https://t.me/s/Awlix_ir",
-    "https://t.me/s/Configforvpn01",
-    "https://t.me/s/vpn_ocean",
-    "https://t.me/s/v2Line",
-    "https://t.me/s/vpn_Nv1",
-    "https://t.me/s/vmessiran",
-    "https://t.me/s/vmessorg",
-    "https://t.me/s/forwardv2ray",
-    "https://t.me/s/polproxy",
-    "https://t.me/s/IRN_VPN",
-    "https://t.me/s/VPNCUSTOMIZE",
-    "https://t.me/s/TVCminer",
-    "https://t.me/s/ServerNett",
-    "https://t.me/s/vmessorg",
-    "https://t.me/s/v2ray_swhil",
-    "https://t.me/s/MrV2Ray",
-    "https://t.me/s/Hope_Net",
-    "https://t.me/s/MehradLearn",
-    "https://t.me/s/lrnbymaa",
-    "https://t.me/s/kingofilter",
-    "https://t.me/s/Lockey_vpn",
-    "https://t.me/s/oneclickvpnkeys",
-    "https://t.me/s/eliya_chiter0",
-    "https://t.me/s/Qv2rayDONATED",
-    "https://t.me/s/Shh_Proxy",
-    "https://t.me/s/v2raycollector",
-    "https://t.me/s/nufilter",
-    "https://t.me/s/DarkTeam_VPN",
-    "https://t.me/s/kiavak",
-    "https://t.me/s/proxxymeliii",
-    "https://t.me/s/flyv2ray",
-    "https://t.me/s/nofiltering2",
-    "https://t.me/s/mehrosaboran",
-    "https://t.me/s/Capital_NET",
-    "https://t.me/s/ShadowProxy66",
-    "https://t.me/s/v2rayNG_Matsuri",
-    "https://t.me/s/DailyV2RY",
-    "https://t.me/s/IBV2RAY",
-    "https://t.me/s/DirectVPN",
-    "https://t.me/s/lightning6",
-    "https://t.me/s/PrivateVPNs",
-    "https://t.me/s/SafeNet_Server",
-    "https://t.me/s/EuServer",
-    "https://t.me/s/V2rayCollectorDonate",
-    "https://t.me/s/mftizi",
-    "https://t.me/s/v2logy",
-    "https://t.me/s/V2pedia",
-    "https://t.me/s/v2rayng_vpnrog",
-    "https://t.me/s/VlessConfig"
-]
+import requests
+
+from extract import extract_configs
+
+SOURCES_FILE = "sources.json"
 
 
 def remove_duplicates(input_list):
@@ -83,24 +18,48 @@ def remove_duplicates(input_list):
     return unique_list
 
 
-html_pages = []
+def load_webpage_addresses(path=SOURCES_FILE):
+    """Read the channel list maintained by check_sources.py."""
+    with open(path, encoding="utf-8") as file:
+        data = json.load(file)
+    entries = data["channels"] if isinstance(data, dict) else data
+    addresses = []
+    for entry in entries:
+        if isinstance(entry, dict):
+            entry = entry.get("channel") or entry.get("url")
+        handle = str(entry).strip().rstrip("/").split("/")[-1].lstrip("@")
+        addresses.append(f"https://t.me/s/{handle}")
+    return remove_duplicates(addresses)
 
-for url in webpage_addresses:
-    response = requests.get(url)
-    html_pages.append(response.text)
+
+webpage_addresses = load_webpage_addresses()
+
+
+def fetch_page(url):
+    """Return the channel preview HTML, or None when the channel is unreachable."""
+    try:
+        response = requests.get(
+            url,
+            timeout=(10, 30),
+            headers={"User-Agent": "Mozilla/5.0 (compatible; v2ray-config-agg/1.0)"},
+        )
+        response.raise_for_status()
+    except requests.RequestException as exc:
+        # One dead or slow channel must not kill the whole run.
+        print(f"skipping {url}: {exc}", file=sys.stderr)
+        return None
+    return response.text
+
+
+with ThreadPoolExecutor(max_workers=8) as pool:
+    html_pages = [page for page in pool.map(fetch_page, webpage_addresses) if page]
 
 codes = []
 
 for page in html_pages:
-    soup = BeautifulSoup(page, 'html.parser')
-    code_tags = soup.find_all('code')
+    codes.extend(extract_configs(page))
 
-    for code_tag in code_tags:
-        code_content = code_tag.text.strip()
-        if "vless://" in code_content or "ss://" in code_content or "vmess://" in code_content or "trojan://" in code_content:
-            codes.append(code_content)
-
-codes = list(set(codes))  # Remove duplicates
+codes = remove_duplicates(codes)  # Remove duplicates, keep stable order
 
 processed_codes = []
 
@@ -123,17 +82,11 @@ updated_hour = new_date_time.strftime("%H")
 final_string = f"{current_month}-{current_day}-{updated_hour}"
 config_string = "#✅ " + str(final_string) + ":00-"
 
-for code in codes:
-    vmess_parts = code.split("vmess://")
-    vless_parts = code.split("vless://")
+processed_codes = remove_duplicates(codes)
 
-    for part in vmess_parts + vless_parts:
-        if "ss://" in part or "vmess://" in part or "vless://" in part or "trojan://" in part:
-            service_name = part.split("serviceName=")[-1].split("&")[0]
-            processed_part = part.split("#")[0]
-            processed_codes.append(processed_part)
-
-processed_codes = remove_duplicates(processed_codes)
+if not processed_codes:
+    # Never replace a good config.txt with an empty one.
+    sys.exit("no configs scraped; keeping existing config.txt untouched")
 
 i = 0
 with open("config.txt", "w", encoding="utf-8") as file:

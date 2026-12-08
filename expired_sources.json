@@ -1,0 +1,185 @@
+{
+  "channels": [
+    {
+      "channel": "Capital_NET",
+      "expired": "2026-12-08",
+      "reason": "stale",
+      "last_post": "2024-02-17T11:23:27+00:00"
+    },
+    {
+      "channel": "Configforvpn01",
+      "expired": "2026-12-08",
+      "reason": "stale",
+      "last_post": "2026-06-18T20:08:46+00:00"
+    },
+    {
+      "channel": "eliya_chiter0",
+      "expired": "2026-12-08",
+      "reason": "stale",
+      "last_post": "2024-04-24T21:37:00+00:00"
+    },
+    {
+      "channel": "filterkoshi",
+      "expired": "2026-12-08",
+      "reason": "dead",
+      "last_post": null
+    },
+    {
+      "channel": "forwardv2ray",
+      "expired": "2026-12-08",
+      "reason": "dead",
+      "last_post": null
+    },
+    {
+      "channel": "freeownvpn",
+      "expired": "2026-12-08",
+      "reason": "stale",
+      "last_post": "2026-10-20T20:30:58+00:00"
+    },
+    {
+      "channel": "IRN_VPN",
+      "expired": "2026-12-08",
+      "reason": "stale",
+      "last_post": "2026-09-24T19:53:51+00:00"
+    },
+    {
+      "channel": "kiavak",
+      "expired": "2026-12-08",
+      "reason": "dead",
+      "last_post": null
+    },
+    {
+      "channel": "lightning6",
+      "expired": "2026-12-08",
+      "reason": "stale",
+      "last_post": "2026-05-03T12:23:20+00:00"
+    },
+    {
+      "channel": "Lockey_vpn",
+      "expired": "2026-12-08",
+      "reason": "stale",
+      "last_post": "2026-06-16T10:31:11+00:00"
+    },
+    {
+      "channel": "mftizi",
+      "expired": "2026-12-08",
+      "reason": "stale",
+      "last_post": "2025-06-07T07:20:02+00:00"
+    },
+    {
+      "channel": "MrV2Ray",
+      "expired": "2026-12-08",
+      "reason": "dead",
+      "last_post": null
+    },
+    {
+      "channel": "msv2raynp",
+      "expired": "2026-12-08",
+      "reason": "stale",
+      "last_post": "2025-11-22T10:02:05+00:00"
+    },
+    {
+      "channel": "polproxy",
+      "expired": "2026-12-08",
+      "reason": "dead",
+      "last_post": null
+    },
+    {
+      "channel": "proxxymeliii",
+      "expired": "2026-12-08",
+      "reason": "dead",
+      "last_post": null
+    },
+    {
+      "channel": "Qv2rayDONATED",
+      "expired": "2026-12-08",
+      "reason": "dead",
+      "last_post": null
+    },
+    {
+      "channel": "SafeNet_Server",
+      "expired": "2026-12-08",
+      "reason": "stale",
+      "last_post": "2026-08-04T16:06:20+00:00"
+    },
+    {
+      "channel": "TVCminer",
+      "expired": "2026-12-08",
+      "reason": "stale",
+      "last_post": "2024-07-07T05:21:17+00:00"
+    },
+    {
+      "channel": "v2Line",
+      "expired": "2026-12-08",
+      "reason": "stale",
+      "last_post": "2025-10-07T23:35:16+00:00"
+    },
+    {
+      "channel": "v2logy",
+      "expired": "2026-12-08",
+      "reason": "stale",
+      "last_post": "2024-08-20T16:53:28+00:00"
+    },
+    {
+      "channel": "V2pedia",
+      "expired": "2026-12-08",
+      "reason": "dead",
+      "last_post": null
+    },
+    {
+      "channel": "v2ray_outlineir",
+      "expired": "2026-12-08",
+      "reason": "stale",
+      "last_post": "2024-12-16T15:44:01+00:00"
+    },
+    {
+      "channel": "v2ray_swhil",
+      "expired": "2026-12-08",
+      "reason": "stale",
+      "last_post": "2024-11-14T12:08:11+00:00"
+    },
+    {
+      "channel": "V2rayCollectorDonate",
+      "expired": "2026-12-08",
+      "reason": "dead",
+      "last_post": null
+    },
+    {
+      "channel": "v2rayng_org",
+      "expired": "2026-12-08",
+      "reason": "dead",
+      "last_post": null
+    },
+    {
+      "channel": "v2rayng_vpnrog",
+      "expired": "2026-12-08",
+      "reason": "dead",
+      "last_post": null
+    },
+    {
+      "channel": "V_2rayngVpn",
+      "expired": "2026-12-08",
+      "reason": "stale",
+      "last_post": "2026-06-03T18:13:19+00:00"
+    },
+    {
+      "channel": "vpn_Nv1",
+      "expired": "2026-12-08",
+      "reason": "dead",
+      "last_post": null
+    },
+    {
+      "channel": "vpn_ocean",
+      "expired": "2026-12-08",
+      "reason": "stale",
+      "last_post": "2026-06-05T08:03:29+00:00"
+    },
+    {
+      "channel": "VpnOrgSec",
+      "expired": "2026-12-08",
+      "reason": "dead",
+      "last_post": null
+    }
+  ],
+  "updated": "2026-12-08T05:53:25+00:00"
+}
