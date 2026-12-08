@@ -5,13 +5,16 @@ on:
     branches:
       - main
     # Only source changes should trigger a run. Commits made by this workflow
-    # only touch config.txt, so they must not re-trigger it (endless loop).
+    # only touch config.txt / verified.txt, so they must not re-trigger it.
     paths:
       - "config.py"
+      - "verify.py"
+      - "extract.py"
       - "requirements.txt"
       - ".github/workflows/actions.yml"
   schedule:
-    - cron: "0 2/12 * * *"
+    # 02:00 UTC, once a day.
+    - cron: "0 2 * * *"
   workflow_dispatch:
 
 permissions:
@@ -24,16 +27,15 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 60
     steps:
 
       - name: checkout repo content
-        uses: actions/checkout@v7 # checkout the repository content to github runner
+        uses: actions/checkout@v7
 
       - name: setup python
         uses: actions/setup-python@v7
         with:
-          # 3.9 is EOL and is not built for the current ubuntu-latest image (26.04).
           python-version: '3.12'
 
       - name: install python packages
@@ -41,17 +43,34 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: execute py script
+      - name: install xray
+        env:
+          XRAY_VERSION: v25.12.8
+        run: |
+          # Pinned: xray v26 removed allowInsecure, which many configs still use.
+          curl -sSLo /tmp/xray.zip \
+            "https://github.com/XTLS/Xray-core/releases/download/${XRAY_VERSION}/Xray-linux-64.zip"
+          mkdir -p xray-bin
+          unzip -q /tmp/xray.zip -d xray-bin
+          chmod +x xray-bin/xray
+          xray-bin/xray version | head -1
+          xray-bin/xray version | grep -q "${XRAY_VERSION#v}" || {
+            echo "unexpected xray version, refusing to verify with it"; exit 1; }
+
+      - name: scrape configs
         run: python config.py
+
+      - name: verify configs by routing real traffic through them
+        run: python verify.py --max-minutes 40
 
       - name: commit and push changes
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          if [ -z "$(git status --porcelain -- config.txt)" ]; then
-            echo "config.txt unchanged, nothing to commit"
+          if [ -z "$(git status --porcelain -- config.txt verified.txt)" ]; then
+            echo "config.txt and verified.txt unchanged, nothing to commit"
             exit 0
           fi
-          git add config.txt
+          git add config.txt verified.txt
           git commit -m "UPDATE $(date -u '+%Y-%m-%d %H:%M:%S') UTC"
           git push
