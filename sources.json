@@ -1,1097 +1,1342 @@
 {
-  "updated": "2026-12-08T06:00:50+00:00",
+  "updated": "2027-01-01T10:52:28+00:00",
   "channels": [
     {
       "channel": "appsooner",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T08:19:04+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 80
+      "last_post": "2026-12-31T23:25:26+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 73
     },
     {
       "channel": "ar14n24b",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T04:52:21+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 287
+      "last_post": "2027-01-01T10:17:06+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 289
     },
     {
       "channel": "archive_android",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T13:15:49+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 35
+      "last_post": "2026-12-31T19:55:30+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 28
     },
     {
       "channel": "ARv2ray",
       "added": "2026-12-08",
-      "last_post": "2026-12-06T18:34:17+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2026-12-21T13:47:34+00:00",
+      "last_checked": "2027-01-01",
       "configs": 0
     },
     {
       "channel": "atlas_v2vpn",
       "added": "2026-12-08",
-      "last_post": "2026-12-06T20:41:05+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 20
+      "last_post": "2027-01-01T00:12:39+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 17
     },
     {
       "channel": "Awlix_ir",
       "added": "2026-12-08",
-      "last_post": "2026-12-05T18:55:12+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 3
+      "last_post": "2026-12-31T23:28:15+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 1
     },
     {
       "channel": "azarbayjab1",
       "added": "2026-12-08",
-      "last_post": "2026-12-04T21:08:31+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 100
+      "last_post": "2026-12-30T13:25:49+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 55
     },
     {
       "channel": "b2hub",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:23:16+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 81
+      "last_post": "2027-01-01T08:39:39+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 57
+    },
+    {
+      "channel": "beshkan",
+      "added": "2027-01-01",
+      "last_post": "2026-12-31T19:14:36+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 16
+    },
+    {
+      "channel": "bigavpn",
+      "added": "2027-01-01",
+      "last_post": "2027-01-01T09:56:07+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 17
     },
     {
       "channel": "bigsmoke_config",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T08:21:34+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 65
+      "last_post": "2026-12-31T21:50:04+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 52
     },
     {
       "channel": "bored_vpn",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T21:48:18+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 29
+      "last_post": "2027-01-01T08:36:13+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 20
+    },
+    {
+      "channel": "capoit",
+      "added": "2027-01-01",
+      "last_post": "2026-12-31T19:48:38+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 16
     },
     {
       "channel": "chillguy_vpn",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:56:36+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 58
-    },
-    {
-      "channel": "cnetvpn",
-      "added": "2026-12-08",
-      "last_post": "2026-11-21T15:04:52+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 45
+      "last_post": "2027-01-01T10:51:52+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 61
     },
     {
       "channel": "config_azad",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T18:38:39+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 14
+      "last_post": "2026-12-31T21:14:26+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 10
+    },
+    {
+      "channel": "config_fre",
+      "added": "2027-01-01",
+      "last_post": "2027-01-01T09:30:25+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 29
     },
     {
       "channel": "config_qavi",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T17:56:14+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 83
+      "last_post": "2026-12-31T21:21:04+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 52
     },
     {
       "channel": "configpluse",
       "added": "2026-12-08",
-      "last_post": "2026-12-06T19:06:18+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 51
+      "last_post": "2027-01-01T09:48:15+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 28
     },
     {
       "channel": "configraygan",
       "added": "2026-12-08",
-      "last_post": "2026-12-05T07:08:16+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 158
+      "last_post": "2026-12-31T21:03:33+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 83
     },
     {
       "channel": "configv2rayng",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T04:01:57+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 255
+      "last_post": "2027-01-01T03:56:10+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 151
+    },
+    {
+      "channel": "configx2ray",
+      "added": "2027-01-01",
+      "last_post": "2027-01-01T10:37:37+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 86
     },
     {
       "channel": "confing_proxi1",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T20:06:22+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 32
+      "last_post": "2027-01-01T10:45:51+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 47
     },
     {
       "channel": "confingv2raayng",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T16:08:47+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 61
+      "last_post": "2027-01-01T08:19:59+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 41
     },
     {
       "channel": "daily_configs",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:20:05+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 146
+      "last_post": "2027-01-01T10:10:21+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 115
+    },
+    {
+      "channel": "daily_free_vpn",
+      "added": "2027-01-01",
+      "last_post": "2027-01-01T10:10:03+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 30
     },
     {
       "channel": "dailyv2rayCF",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:49:11+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2027-01-01T10:44:33+00:00",
+      "last_checked": "2027-01-01",
       "configs": 99
     },
     {
       "channel": "DailyV2RY",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T20:02:34+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2027-01-01T07:30:36+00:00",
+      "last_checked": "2027-01-01",
       "configs": 0
     },
     {
       "channel": "DarkTeam_VPN",
       "added": "2026-12-08",
-      "last_post": "2026-12-06T21:33:30+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2027-01-01T10:51:41+00:00",
+      "last_checked": "2027-01-01",
       "configs": 0
+    },
+    {
+      "channel": "deamnet_proxy",
+      "added": "2027-01-01",
+      "last_post": "2027-01-01T00:20:49+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 20
     },
     {
       "channel": "DirectVPN",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T19:55:01+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 14
+      "last_post": "2027-01-01T10:36:12+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 11
     },
     {
       "channel": "erfanandroid",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T14:27:28+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 32
+      "last_post": "2027-01-01T09:51:02+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 55
     },
     {
       "channel": "EuServer",
       "added": "2026-12-08",
-      "last_post": "2026-11-28T08:36:04+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2026-12-28T06:56:20+00:00",
+      "last_checked": "2027-01-01",
       "configs": 0
     },
     {
       "channel": "express_freevpn",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T20:14:15+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 60
+      "last_post": "2027-01-01T09:26:49+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 63
     },
     {
       "channel": "expressvpn_420",
       "added": "2026-12-08",
-      "last_post": "2026-12-05T07:32:24+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 49
+      "last_post": "2027-01-01T06:48:08+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 48
     },
     {
       "channel": "farah_vpn",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T04:54:35+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2027-01-01T10:18:54+00:00",
+      "last_checked": "2027-01-01",
       "configs": 200
     },
     {
       "channel": "farahvpn",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T04:08:13+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 168
+      "last_post": "2027-01-01T08:38:29+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 194
     },
     {
       "channel": "farazv2ray",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T21:35:38+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 113
+      "last_post": "2027-01-01T09:55:22+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 129
     },
     {
       "channel": "farsiproxi",
       "added": "2026-12-08",
       "last_post": "2026-12-08T04:03:23+00:00",
-      "last_checked": "2026-12-08",
+      "last_checked": "2027-01-01",
       "configs": 55
     },
     {
       "channel": "fastkanfig",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T22:55:24+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 66
+      "last_post": "2027-01-01T10:43:10+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 144
     },
     {
       "channel": "filembad",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:53:21+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 91
+      "last_post": "2027-01-01T10:47:27+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 85
     },
     {
       "channel": "flyv2ray",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T20:31:05+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 64
+      "last_post": "2027-01-01T10:21:44+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 113
     },
     {
       "channel": "FOX_VPN66",
       "added": "2026-12-08",
-      "last_post": "2026-12-04T18:07:51+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2027-01-01T10:49:07+00:00",
+      "last_checked": "2027-01-01",
       "configs": 0
     },
     {
       "channel": "freakconfig",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T17:54:10+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 31
+      "last_post": "2027-01-01T10:49:02+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 28
     },
     {
       "channel": "free1_vpn",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:00:36+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 114
+      "last_post": "2027-01-01T09:46:30+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 133
     },
     {
       "channel": "free1ss",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:00:02+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 12
-    },
-    {
-      "channel": "free_vpn_ch",
-      "added": "2026-12-08",
-      "last_post": "2026-11-30T18:56:09+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 119
+      "last_post": "2026-12-31T17:10:48+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 0
     },
     {
       "channel": "free_world2",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:06:32+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 8
+      "last_post": "2027-01-01T10:51:36+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 11
     },
     {
       "channel": "freedom_iran_npv",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T23:37:02+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 67
+      "last_post": "2027-01-01T06:25:24+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 57
     },
     {
       "channel": "freenettir",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:45:28+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 52
+      "last_post": "2027-01-01T10:37:17+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 47
+    },
+    {
+      "channel": "getxconfig",
+      "added": "2027-01-01",
+      "last_post": "2027-01-01T10:32:38+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 20
     },
     {
       "channel": "gh_v2rayng",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T12:23:00+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 85
+      "last_post": "2027-01-01T08:39:01+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 97
     },
     {
       "channel": "ghand_sheken",
       "added": "2026-12-08",
-      "last_post": "2026-12-06T20:46:00+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 29
+      "last_post": "2026-12-25T13:36:51+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 52
     },
     {
       "channel": "gozargahazad",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:58:06+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 17
+      "last_post": "2027-01-01T10:51:05+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 14
     },
     {
       "channel": "h110vpn",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:02:58+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2027-01-01T06:17:01+00:00",
+      "last_checked": "2027-01-01",
       "configs": 22
     },
     {
       "channel": "hajmvpn_config",
       "added": "2026-12-08",
-      "last_post": "2026-11-30T19:09:13+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 51
+      "last_post": "2027-01-01T01:00:15+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 55
     },
     {
       "channel": "hex_proxy",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T19:13:31+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 55
+      "last_post": "2027-01-01T10:15:26+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 51
     },
     {
       "channel": "hi_proxy_iran",
       "added": "2026-12-08",
-      "last_post": "2026-12-03T10:57:16+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 42
+      "last_post": "2026-12-31T04:11:35+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 50
+    },
+    {
+      "channel": "hiddifyv2rayconfigs",
+      "added": "2027-01-01",
+      "last_post": "2026-12-31T18:59:04+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 21
     },
     {
       "channel": "Hope_Net",
       "added": "2026-12-08",
-      "last_post": "2026-12-05T16:44:51+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 84
+      "last_post": "2026-12-28T10:49:13+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 0
     },
     {
       "channel": "hopev2ray",
       "added": "2026-12-08",
-      "last_post": "2026-11-26T13:36:10+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2026-12-20T14:50:58+00:00",
+      "last_checked": "2027-01-01",
       "configs": 93
     },
     {
       "channel": "i10vpn",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T07:56:41+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 61
+      "last_post": "2027-01-01T05:20:10+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 0
     },
     {
       "channel": "IBV2RAY",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:03:00+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2027-01-01T10:32:27+00:00",
+      "last_checked": "2027-01-01",
       "configs": 0
     },
     {
       "channel": "icv2ray",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T19:57:35+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 104
+      "last_post": "2026-12-31T18:49:50+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 93
+    },
+    {
+      "channel": "iproxychannel",
+      "added": "2027-01-01",
+      "last_post": "2027-01-01T10:41:20+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 74
     },
     {
       "channel": "iran_v2ray1",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T17:06:56+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 19
+      "last_post": "2027-01-01T09:15:41+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 8
     },
     {
       "channel": "iranconnecting",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:58:06+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 19
+      "last_post": "2027-01-01T10:51:26+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 26
+    },
+    {
+      "channel": "irconfiig",
+      "added": "2027-01-01",
+      "last_post": "2027-01-01T10:27:43+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 24
     },
     {
       "channel": "irv2rey",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T12:23:06+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 112
+      "last_post": "2027-01-01T08:39:01+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 97
     },
     {
       "channel": "kafing_2",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T19:21:24+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2027-01-01T10:44:08+00:00",
+      "last_checked": "2027-01-01",
       "configs": 47
     },
     {
       "channel": "kasibam1",
       "added": "2026-12-08",
-      "last_post": "2026-12-04T17:15:51+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 50
+      "last_post": "2026-12-31T17:39:32+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 39
     },
     {
       "channel": "keysoutline",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T19:00:51+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 70
+      "last_post": "2027-01-01T10:00:16+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 0
     },
     {
       "channel": "kingofilter",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T16:47:55+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2027-01-01T10:32:49+00:00",
+      "last_checked": "2027-01-01",
       "configs": 0
+    },
+    {
+      "channel": "kurdconfig",
+      "added": "2027-01-01",
+      "last_post": "2027-01-01T10:17:10+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 38
+    },
+    {
+      "channel": "lonup_m",
+      "added": "2027-01-01",
+      "last_post": "2027-01-01T10:50:44+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 171
     },
     {
       "channel": "lrnbymaa",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:54:37+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 56
+      "last_post": "2027-01-01T09:55:35+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 52
     },
     {
       "channel": "marambashi",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T02:34:43+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 62
+      "last_post": "2027-01-01T10:50:39+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 70
     },
     {
       "channel": "masterserver1",
       "added": "2026-12-08",
-      "last_post": "2026-11-15T18:00:41+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 52
+      "last_post": "2027-01-01T08:59:14+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 28
     },
     {
       "channel": "mdvpnsec",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T09:06:53+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 84
+      "last_post": "2026-12-31T23:17:54+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 56
     },
     {
       "channel": "MehradLearn",
       "added": "2026-12-08",
-      "last_post": "2026-12-03T13:54:32+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2027-01-01T09:09:28+00:00",
+      "last_checked": "2027-01-01",
       "configs": 0
     },
     {
       "channel": "mehrosaboran",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T20:52:18+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 38
+      "last_post": "2026-12-31T22:15:39+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 30
     },
     {
       "channel": "meliproxyy",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T20:54:40+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 148
+      "last_post": "2027-01-01T10:50:47+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 232
     },
     {
       "channel": "MsV2ray",
       "added": "2026-12-08",
-      "last_post": "2026-11-30T10:00:18+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2026-12-31T21:51:41+00:00",
+      "last_checked": "2027-01-01",
       "configs": 0
     },
     {
       "channel": "mtmvpn",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T19:31:30+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 79
+      "last_post": "2026-12-31T20:55:46+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 39
     },
     {
       "channel": "mtproxy_lists",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:57:05+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 65
+      "last_post": "2027-01-01T10:17:05+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 20
+    },
+    {
+      "channel": "namazvpn",
+      "added": "2027-01-01",
+      "last_post": "2027-01-01T10:48:33+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 16
     },
     {
       "channel": "nap_v2ray",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T17:59:12+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2026-12-20T22:59:43+00:00",
+      "last_checked": "2027-01-01",
       "configs": 32
     },
     {
       "channel": "net2proxy",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:53:46+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 36
+      "last_post": "2027-01-01T10:44:52+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 5
+    },
+    {
+      "channel": "netmeli_channel",
+      "added": "2027-01-01",
+      "last_post": "2027-01-01T08:16:43+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 33
+    },
+    {
+      "channel": "netmellianti",
+      "added": "2027-01-01",
+      "last_post": "2027-01-01T08:14:04+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 16
     },
     {
       "channel": "netnewz",
       "added": "2026-12-08",
-      "last_post": "2026-12-05T22:05:12+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 34
+      "last_post": "2026-12-28T20:59:20+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 36
     },
     {
       "channel": "networld_vpn",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:27:01+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 36
+      "last_post": "2027-01-01T09:57:01+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 23
+    },
+    {
+      "channel": "nexus_nett",
+      "added": "2027-01-01",
+      "last_post": "2027-01-01T07:31:58+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 53
     },
     {
       "channel": "nexus_panell",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T02:27:55+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 53
+      "last_post": "2027-01-01T10:48:50+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 14
     },
     {
       "channel": "nitrustore",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T13:27:06+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 70
+      "last_post": "2027-01-01T10:46:32+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 77
     },
     {
       "channel": "nofiltering2",
       "added": "2026-12-08",
-      "last_post": "2026-12-06T19:23:41+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 63
+      "last_post": "2026-12-31T11:26:22+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 62
     },
     {
       "channel": "nufilter",
       "added": "2026-12-08",
-      "last_post": "2026-12-06T19:10:17+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2026-12-30T09:00:03+00:00",
+      "last_checked": "2027-01-01",
       "configs": 0
     },
     {
       "channel": "oneclickvpnkeys",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T20:15:50+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 77
+      "last_post": "2027-01-01T10:09:13+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 58
     },
     {
       "channel": "orange_vpns",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:33:50+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 146
+      "last_post": "2027-01-01T06:56:23+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 109
+    },
+    {
+      "channel": "outline_ir",
+      "added": "2027-01-01",
+      "last_post": "2026-12-25T13:54:20+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 27
     },
     {
       "channel": "Outline_Vpn",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T18:07:38+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 165
+      "last_post": "2027-01-01T08:54:36+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 141
     },
     {
       "channel": "outlineOpenKey",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T18:53:38+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 78
+      "last_post": "2027-01-01T10:00:16+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 0
+    },
+    {
+      "channel": "persianvpnhub",
+      "added": "2027-01-01",
+      "last_post": "2027-01-01T10:26:00+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 20
     },
     {
       "channel": "PrivateVPNs",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T19:55:00+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 14
+      "last_post": "2027-01-01T10:36:11+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 11
     },
     {
       "channel": "proxy_mtm",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T19:31:30+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 79
+      "last_post": "2026-12-31T20:55:46+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 39
     },
     {
       "channel": "proxymtalpha",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T19:17:55+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 86
+      "last_post": "2027-01-01T08:50:37+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 72
     },
     {
       "channel": "prrofile_purple",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T19:58:50+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 139
+      "last_post": "2027-01-01T10:46:21+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 132
     },
     {
-      "channel": "quantumvpn_vip",
-      "added": "2026-12-08",
-      "last_post": "2026-11-14T18:26:35+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 32
+      "channel": "qara_atayi",
+      "added": "2027-01-01",
+      "last_post": "2026-12-31T22:41:15+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 23
     },
     {
       "channel": "rayhub_ir",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T15:04:08+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 136
+      "last_post": "2026-12-31T18:01:47+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 84
     },
     {
       "channel": "rayphoriahub",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T20:50:52+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 62
+      "last_post": "2027-01-01T09:42:30+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 79
     },
     {
       "channel": "rxv2ray",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T04:59:03+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 88
+      "last_post": "2027-01-01T09:25:47+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 102
     },
     {
       "channel": "selinc",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T15:23:48+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 32
+      "last_post": "2026-12-31T21:16:38+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 47
     },
     {
       "channel": "server_dns",
       "added": "2026-12-08",
       "last_post": "2026-12-05T17:57:36+00:00",
-      "last_checked": "2026-12-08",
+      "last_checked": "2027-01-01",
       "configs": 35
     },
     {
       "channel": "ServerNett",
       "added": "2026-12-08",
-      "last_post": "2026-12-04T19:25:03+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2027-01-01T10:19:01+00:00",
+      "last_checked": "2027-01-01",
       "configs": 0
     },
     {
       "channel": "ShadowProxy66",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T21:23:43+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2027-01-01T10:48:42+00:00",
+      "last_checked": "2027-01-01",
       "configs": 0
     },
     {
       "channel": "shadowsocks_phs",
       "added": "2026-12-08",
-      "last_post": "2026-12-02T19:51:45+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 108
+      "last_post": "2026-12-20T13:13:41+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 114
     },
     {
       "channel": "ShadowSocks_s",
       "added": "2026-12-08",
-      "last_post": "2026-12-06T21:22:24+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2026-12-31T23:25:21+00:00",
+      "last_checked": "2027-01-01",
       "configs": 0
+    },
+    {
+      "channel": "shadowsockskeys",
+      "added": "2027-01-01",
+      "last_post": "2027-01-01T10:03:16+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 16
     },
     {
       "channel": "ShadowsocksM",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T04:15:47+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 0
+      "last_post": "2027-01-01T10:30:32+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 40
+    },
+    {
+      "channel": "sheriffnet",
+      "added": "2027-01-01",
+      "last_post": "2026-12-19T15:50:39+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 18
     },
     {
       "channel": "Shh_Proxy",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T08:28:52+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 139
+      "last_post": "2027-01-01T08:51:01+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 57
+    },
+    {
+      "channel": "singbox1",
+      "added": "2027-01-01",
+      "last_post": "2027-01-01T10:51:38+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 23
+    },
+    {
+      "channel": "skyliink_vpn",
+      "added": "2027-01-01",
+      "last_post": "2026-12-31T20:43:56+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 16
     },
     {
       "channel": "soskeynet",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:20:53+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 174
+      "last_post": "2027-01-01T10:50:45+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 171
+    },
+    {
+      "channel": "sparrk_vpn",
+      "added": "2027-01-01",
+      "last_post": "2026-12-22T05:43:09+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 27
     },
     {
       "channel": "spartan_yt",
       "added": "2026-12-08",
-      "last_post": "2026-12-03T09:34:47+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 135
+      "last_post": "2026-12-31T19:06:38+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 134
+    },
+    {
+      "channel": "ssrsub",
+      "added": "2027-01-01",
+      "last_post": "2026-12-30T08:59:50+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 19
     },
     {
       "channel": "surfboardv2ray",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:00:53+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 45
+      "last_post": "2027-01-01T10:01:03+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 49
     },
     {
       "channel": "taziyanteam",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T03:02:41+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 85
+      "last_post": "2027-01-01T10:45:25+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 8
+    },
+    {
+      "channel": "tehranargo",
+      "added": "2027-01-01",
+      "last_post": "2027-01-01T10:39:21+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 38
     },
     {
       "channel": "tik7net_vpn",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T19:20:52+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 64
+      "last_post": "2026-12-31T18:57:18+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 92
     },
     {
       "channel": "tootffarangi",
       "added": "2026-12-08",
-      "last_post": "2026-12-04T15:08:08+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 46
+      "last_post": "2026-12-31T21:53:29+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 45
     },
     {
       "channel": "tootffarangi2",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:53:23+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 171
+      "last_post": "2027-01-01T10:50:48+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 186
+    },
+    {
+      "channel": "uonvpn",
+      "added": "2027-01-01",
+      "last_post": "2026-12-31T12:41:29+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 55
+    },
+    {
+      "channel": "v2_mod_shop",
+      "added": "2027-01-01",
+      "last_post": "2027-01-01T10:13:21+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 37
     },
     {
       "channel": "v2all",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:59:44+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 45
+      "last_post": "2027-01-01T10:50:48+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 35
+    },
+    {
+      "channel": "v2box",
+      "added": "2027-01-01",
+      "last_post": "2026-12-31T23:55:58+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 20
+    },
+    {
+      "channel": "v2box_iran1",
+      "added": "2027-01-01",
+      "last_post": "2026-12-13T14:16:34+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 38
     },
     {
       "channel": "v2hubir",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:51:20+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 159
+      "last_post": "2027-01-01T10:47:07+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 143
     },
     {
       "channel": "v2ngfast",
       "added": "2026-12-08",
-      "last_post": "2026-11-15T18:14:38+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 44
+      "last_post": "2027-01-01T10:29:24+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 28
     },
     {
       "channel": "v2ngnet",
       "added": "2026-12-08",
-      "last_post": "2026-11-14T18:11:24+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 38
+      "last_post": "2026-12-30T10:29:01+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 21
     },
     {
       "channel": "v2ray1_ng",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:01:20+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 114
+      "last_post": "2027-01-01T09:46:22+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 127
     },
     {
       "channel": "v2ray313",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T16:36:09+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 124
+      "last_post": "2026-12-31T11:23:30+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 0
     },
     {
       "channel": "v2ray45",
       "added": "2026-12-08",
-      "last_post": "2026-11-17T20:34:36+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 30
+      "last_post": "2026-12-31T20:09:05+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 29
     },
     {
       "channel": "v2ray_alpha",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T19:30:20+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 92
+      "last_post": "2027-01-01T08:50:22+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 84
     },
     {
       "channel": "v2ray_collector",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:46:55+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 34
+      "last_post": "2027-01-01T10:47:53+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 37
+    },
+    {
+      "channel": "v2ray_configs_pool",
+      "added": "2027-01-01",
+      "last_post": "2026-12-31T18:52:56+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 45
     },
     {
       "channel": "v2ray_configs_pools",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T19:05:34+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 117
+      "last_post": "2027-01-01T10:24:14+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 104
     },
     {
       "channel": "v2ray_confiig",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T18:57:48+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 149
+      "last_post": "2027-01-01T09:15:48+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 135
     },
     {
       "channel": "v2ray_confing33",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T04:17:38+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 79
+      "last_post": "2027-01-01T10:14:38+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 40
     },
     {
       "channel": "v2ray_dalghak",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T04:58:04+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 178
+      "last_post": "2027-01-01T10:36:18+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 140
     },
     {
       "channel": "v2ray_free_conf",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:59:01+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2027-01-01T10:50:02+00:00",
+      "last_checked": "2027-01-01",
       "configs": 20
     },
     {
       "channel": "v2ray_ng",
       "added": "2026-12-08",
       "last_post": "2026-12-02T10:31:37+00:00",
-      "last_checked": "2026-12-08",
+      "last_checked": "2027-01-01",
       "configs": 125
     },
     {
       "channel": "v2ray_official",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T19:16:40+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 290
+      "last_post": "2027-01-01T09:33:24+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 280
     },
     {
       "channel": "v2ray_phoenix",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T16:10:30+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 95
+      "last_post": "2027-01-01T07:08:05+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 106
     },
     {
       "channel": "V2RAY_VMESS_free",
       "added": "2026-12-08",
-      "last_post": "2026-12-03T12:12:41+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2027-01-01T07:06:50+00:00",
+      "last_checked": "2027-01-01",
       "configs": 0
     },
     {
       "channel": "v2rayargon",
       "added": "2026-12-08",
-      "last_post": "2026-12-05T10:33:19+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 57
+      "last_post": "2027-01-01T08:54:23+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 68
     },
     {
       "channel": "v2raybaaz",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T00:20:39+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 63
+      "last_post": "2027-01-01T08:21:41+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 59
     },
     {
       "channel": "v2raych",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:58:12+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 91
+      "last_post": "2027-01-01T10:44:10+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 70
     },
     {
       "channel": "v2raycollector",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:39:57+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 60
+      "last_post": "2027-01-01T10:00:24+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 32
     },
     {
       "channel": "v2rayng3",
       "added": "2026-12-08",
       "last_post": "2026-12-02T10:31:37+00:00",
-      "last_checked": "2026-12-08",
+      "last_checked": "2027-01-01",
       "configs": 124
     },
     {
       "channel": "v2rayng_1378",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T15:23:51+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 59
+      "last_post": "2026-12-31T21:16:43+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 54
     },
     {
       "channel": "v2rayNG_Matsuri",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T23:57:20+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 66
+      "last_post": "2027-01-01T00:51:10+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 63
     },
     {
       "channel": "v2rayngvpn",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T21:02:47+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 64
+      "last_post": "2027-01-01T10:30:54+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 70
     },
     {
       "channel": "v2rayngx",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T20:58:19+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 61
+      "last_post": "2027-01-01T02:42:37+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 41
+    },
+    {
+      "channel": "v2rayroz",
+      "added": "2027-01-01",
+      "last_post": "2027-01-01T09:05:43+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 17
     },
     {
       "channel": "v2raysaman",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T20:43:50+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 108
+      "last_post": "2026-12-31T22:51:25+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 82
     },
     {
       "channel": "v2ry_proxy",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T17:58:14+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 103
-    },
-    {
-      "channel": "v2source",
-      "added": "2026-12-08",
-      "last_post": "2026-11-12T10:46:59+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 53
-    },
-    {
-      "channel": "v2xay",
-      "added": "2026-12-08",
-      "last_post": "2026-11-13T19:34:53+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 54
+      "last_post": "2026-12-28T15:06:43+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 109
     },
     {
       "channel": "vasl_bashim",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T18:32:56+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 29
+      "last_post": "2027-01-01T10:40:35+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 35
+    },
+    {
+      "channel": "vaslvip",
+      "added": "2027-01-01",
+      "last_post": "2026-12-31T19:00:08+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 19
     },
     {
       "channel": "vconfing",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T23:09:23+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 53
+      "last_post": "2026-12-31T23:13:04+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 39
     },
     {
       "channel": "vegaas_vpn",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T17:39:55+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 31
+      "last_post": "2026-12-31T20:46:23+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 24
     },
     {
       "channel": "vistav2ray",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T10:07:23+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 92
+      "last_post": "2026-12-31T21:01:17+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 18
     },
     {
       "channel": "VlessConfig",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T19:55:02+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 14
+      "last_post": "2027-01-01T10:36:13+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 11
+    },
+    {
+      "channel": "vmesc",
+      "added": "2027-01-01",
+      "last_post": "2026-12-25T13:37:12+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 32
+    },
+    {
+      "channel": "vmess_ir",
+      "added": "2027-01-01",
+      "last_post": "2026-12-25T13:55:10+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 33
     },
     {
       "channel": "vmessiran",
       "added": "2026-12-08",
-      "last_post": "2026-12-06T20:51:04+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2026-12-31T20:25:32+00:00",
+      "last_checked": "2027-01-01",
       "configs": 0
     },
     {
       "channel": "vmesskhodam",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T16:01:06+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 65
+      "last_post": "2027-01-01T10:32:40+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 38
     },
     {
       "channel": "vmessorg",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T20:19:10+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2027-01-01T10:21:34+00:00",
+      "last_checked": "2027-01-01",
       "configs": 0
     },
     {
       "channel": "VmessProtocol",
       "added": "2026-12-08",
-      "last_post": "2026-12-04T15:44:55+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 1
+      "last_post": "2027-01-01T10:49:32+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 55
     },
     {
       "channel": "vpn_click",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T21:01:51+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 57
+      "last_post": "2027-01-01T09:37:46+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 63
+    },
+    {
+      "channel": "vpn_ioss",
+      "added": "2027-01-01",
+      "last_post": "2026-12-29T18:15:32+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 17
     },
     {
       "channel": "vpn_mafia",
       "added": "2026-12-08",
-      "last_post": "2026-12-01T23:45:17+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 32
+      "last_post": "2026-12-29T17:12:49+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 21
     },
     {
       "channel": "vpn_tehran",
       "added": "2026-12-08",
-      "last_post": "2026-12-05T00:13:42+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 80
+      "last_post": "2026-12-28T11:18:50+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 51
+    },
+    {
+      "channel": "vpnaloo",
+      "added": "2027-01-01",
+      "last_post": "2026-12-07T14:31:16+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 28
     },
     {
       "channel": "VPNCUSTOMIZE",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T18:39:44+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2026-12-31T20:39:35+00:00",
+      "last_checked": "2027-01-01",
       "configs": 0
     },
     {
       "channel": "vpnfail_v2ray",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:51:01+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 19
+      "last_post": "2027-01-01T10:42:02+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 20
     },
     {
       "channel": "vpnfast2ray",
       "added": "2026-12-08",
-      "last_post": "2026-11-24T06:49:29+00:00",
-      "last_checked": "2026-12-08",
+      "last_post": "2026-12-13T12:23:22+00:00",
+      "last_checked": "2027-01-01",
       "configs": 45
+    },
+    {
+      "channel": "vpnine1",
+      "added": "2027-01-01",
+      "last_post": "2027-01-01T10:42:43+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 192
     },
     {
       "channel": "vpnsal",
       "added": "2026-12-08",
-      "last_post": "2026-12-08T05:49:31+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 56
+      "last_post": "2027-01-01T10:50:14+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 45
+    },
+    {
+      "channel": "vpnserverrr",
+      "added": "2027-01-01",
+      "last_post": "2027-01-01T10:20:00+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 47
     },
     {
       "channel": "vpnv2rayngv",
       "added": "2026-12-08",
-      "last_post": "2026-11-26T12:33:19+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 142
+      "last_post": "2026-12-15T12:50:10+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 161
     },
     {
       "channel": "zero_tunnel",
       "added": "2026-12-08",
-      "last_post": "2026-12-07T17:48:07+00:00",
-      "last_checked": "2026-12-08",
-      "configs": 31
+      "last_post": "2027-01-01T09:35:04+00:00",
+      "last_checked": "2027-01-01",
+      "configs": 19
     }
   ]
 }

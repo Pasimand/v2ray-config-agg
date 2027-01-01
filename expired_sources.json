@@ -7,6 +7,12 @@
       "last_post": "2024-02-17T11:23:27+00:00"
     },
     {
+      "channel": "cnetvpn",
+      "expired": "2027-01-01",
+      "reason": "stale",
+      "last_post": "2026-11-21T15:04:52+00:00"
+    },
+    {
       "channel": "Configforvpn01",
       "expired": "2026-12-08",
       "reason": "stale",
@@ -29,6 +35,12 @@
       "expired": "2026-12-08",
       "reason": "dead",
       "last_post": null
+    },
+    {
+      "channel": "free_vpn_ch",
+      "expired": "2027-01-01",
+      "reason": "stale",
+      "last_post": "2026-11-30T18:56:09+00:00"
     },
     {
       "channel": "freeownvpn",
@@ -89,6 +101,12 @@
       "expired": "2026-12-08",
       "reason": "dead",
       "last_post": null
+    },
+    {
+      "channel": "quantumvpn_vip",
+      "expired": "2027-01-01",
+      "reason": "stale",
+      "last_post": "2026-11-14T18:26:35+00:00"
     },
     {
       "channel": "Qv2rayDONATED",
@@ -157,6 +175,18 @@
       "last_post": null
     },
     {
+      "channel": "v2source",
+      "expired": "2027-01-01",
+      "reason": "stale",
+      "last_post": "2026-11-12T10:46:59+00:00"
+    },
+    {
+      "channel": "v2xay",
+      "expired": "2027-01-01",
+      "reason": "stale",
+      "last_post": "2026-11-13T19:34:53+00:00"
+    },
+    {
       "channel": "V_2rayngVpn",
       "expired": "2026-12-08",
       "reason": "stale",
@@ -181,5 +211,5 @@
       "last_post": null
     }
   ],
-  "updated": "2026-12-08T05:53:25+00:00"
+  "updated": "2027-01-01T10:52:28+00:00"
 }
